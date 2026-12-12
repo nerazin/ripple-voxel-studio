@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"build":"esbuild src/main.js --bundle --minify --outfile=dist/app.js"},"dependencies":{"@fontsource-variable/nunito":"^5.2.5","esbuild":"^0.25.0"}}
